@@ -33,13 +33,35 @@ def calculate_grade(average):
 
 # Add student
 def add_student(students):
-    student_id = input("Enter Student ID: ")
+    student_id = input("Enter Student ID: ").strip()
 
     if student_id in students:
         print("Student ID already exists!")
         return
 
-    name = input("Enter Student Name: ")
+    # Check for duplicate student name
+    while True:
+        name = input("Enter Student Name: ").strip()
+        
+        if not name:
+            print("Student name cannot be empty.")
+            continue
+
+        # Check if name already exists (case-insensitive)
+        name_exists = any(
+            student["name"].strip().lower() == name.lower() 
+            for student in students.values()
+        )
+
+        if name_exists:
+            print(f"The name '{name}' already exists!")
+            choice = input("Would you like to enter a different name? (y/n): ").strip().lower()
+            if choice != "y":
+                print("Student addition cancelled.")
+                return
+        else:
+            break
+
     subjects = {}
 
     try:
@@ -50,7 +72,7 @@ def add_student(students):
             return
 
         for i in range(count):
-            subject = input(f"Enter subject {i+1} name: ")
+            subject = input(f"Enter subject {i+1} name: ").strip()
 
             if subject in subjects:
                 print("Subject already entered!")
