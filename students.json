@@ -1,0 +1,35 @@
+{
+    "1": {
+        "name": "Student1",
+        "subjects": {
+            "Sub1": 98.0,
+            "Sub2": 67.0,
+            "Sub3": 89.0
+        },
+        "total": 254.0,
+        "average": 84.66666666666667,
+        "grade": "A"
+    },
+    "2": {
+        "name": "Student2",
+        "subjects": {
+            "Sub1": 56.0,
+            "Sub2": 99.0,
+            "Sub3": 76.0
+        },
+        "total": 231.0,
+        "average": 77.0,
+        "grade": "B"
+    },
+    "3": {
+        "name": "Student2",
+        "subjects": {
+            "Sub1": 56.0,
+            "Sub2": 67.0,
+            "Sub3": 89.0
+        },
+        "total": 212.0,
+        "average": 70.66666666666667,
+        "grade": "B"
+    }
+}
