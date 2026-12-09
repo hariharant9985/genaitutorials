@@ -31,5 +31,16 @@
         "total": 212.0,
         "average": 70.66666666666667,
         "grade": "B"
+    },
+    "4": {
+        "name": "Student4",
+        "subjects": {
+            "Sub1": 67.0,
+            "Sub2": 89.0,
+            "Sub3": 23.0
+        },
+        "total": 179.0,
+        "average": 59.666666666666664,
+        "grade": "D"
     }
 }
