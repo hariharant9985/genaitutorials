@@ -9,7 +9,7 @@ I am acting as a **Registered Dietitian and Clinical Nutritionist** specializing
 To design a nutrient-dense, 7-day vegetarian meal plan covering **Breakfast, Lunch, Light Snack, and Dinner**, paired with a structured daily home exercise routine to optimize calorie burn and metabolic health.
 
 ### **C - Context**
-* **Target Profile:** 41-year-old male (focusing on lean muscle maintenance, steady energy, heart health, and metabolic efficiency; targeting roughly $1,800 - 1,950\text{ kcal/day}$).
+* **Target Profile:** 41-year-old male (focusing on lean muscle maintenance, steady energy, heart health, and metabolic efficiency; targeting roughly 1,800 - 1,950 kcal/day).
 * **Dietary Rules:** 100% Vegetarian. **Plain milk is strictly excluded**, while fermented and cultured dairy products (Greek yogurt/curd, paneer, buttermilk, cottage cheese) are incorporated for high-bioavailability protein and gut health.
 * **Activity Integration:** Since the plan includes 4 balanced meals daily, a 30-to-40-minute no-equipment home workout routine is included to create a healthy caloric deficit/balance and support cardiovascular and muscular fitness.
 
@@ -22,42 +22,42 @@ A consolidated 7-day nutritional table with the columns: **Day | Meal | Dish | P
 
 | Day | Meal | Dish | Portion Along with Quantity and Calories |
 | :--- | :--- | :--- | :--- |
-| **Monday** | **Breakfast** | Vegetable Besan (Chickpea) Chilla with Mint Curd Dip | 2 medium chillas ($120\text{ g}$ batter) + $1/2\text{ cup}$ ($100\text{ g}$) low-fat curd ($380\text{ kcal}$) |
-| **Monday** | **Lunch** | Brown Rice, Palak Paneer & Cucumber Raita | $1\text{ cup}$ ($150\text{ g}$) cooked brown rice + $1\text{ cup}$ ($150\text{ g}$) palak paneer ($80\text{ g}$ paneer) + $1/2\text{ cup}$ ($100\text{ g}$) raita ($560\text{ kcal}$) |
-| **Monday** | **Light Snack** | Roasted Makhana (Fox Nuts) & Green Tea | $1\text{ cup}$ ($30\text{ g}$) ghee-roasted makhana + $1\text{ cup}$ ($200\text{ ml}$) unsweetened green tea ($130\text{ kcal}$) |
-| **Monday** | **Dinner** | Quinoa & Mixed Vegetable Khichdi with Roasted Papad | $1.5\text{ cups}$ ($250\text{ g}$) cooked quinoa-moong dal khichdi + 1 roasted urad papad ($430\text{ kcal}$) |
-| **Tuesday** | **Breakfast** | Savory Oats Upma with Peanuts & Greek Yogurt | $1\text{ bowl}$ ($60\text{ g}$ dry oats cooked with veggies & $10\text{ g}$ peanuts) + $1/2\text{ cup}$ ($100\text{ g}$) plain Greek yogurt ($410\text{ kcal}$) |
-| **Tuesday** | **Lunch** | Multigrain Roti, Rajma (Kidney Beans) Masala & Salad | 2 medium rotis ($70\text{ g}$ flour) + $1\text{ cup}$ ($180\text{ g}$) rajma curry + $1\text{ cup}$ ($100\text{ g}$) kachumber salad ($550\text{ kcal}$) |
-| **Tuesday** | **Light Snack** | Sprouted Moong Chaat with Lemon | $1\text{ cup}$ ($120\text{ g}$) steamed moong sprouts with chopped onion, tomato & lemon ($150\text{ kcal}$) |
-| **Tuesday** | **Dinner** | Grilled Paneer & Bell Pepper Skewers with Vegetable Clear Soup | $120\text{ g}$ marinated grilled paneer & veggies + $1\text{ bowl}$ ($250\text{ ml}$) clear vegetable soup ($420\text{ kcal}$) |
-| **Wednesday** | **Breakfast** | Moong Dal Toast (Open-Faced) & Spiced Buttermilk (Chaas) | 2 slices whole-wheat bread ($70\text{ g}$) topped with $60\text{ g}$ spiced moong paste + 1 glass ($250\text{ ml}$) chaas ($390\text{ kcal}$) |
-| **Wednesday** | **Lunch** | Millet (Jowar/Bajra) Bhakri, Baingan Bharta & Dal Tadka | 2 medium bhakris ($80\text{ g}$ flour) + $1\text{ cup}$ ($150\text{ g}$) baingan bharta + $1/2\text{ cup}$ ($100\text{ g}$) yellow dal ($540\text{ kcal}$) |
-| **Wednesday** | **Light Snack** | Apple Slices with Unsweetened Peanut Butter | 1 medium apple ($150\text{ g}$) + $1\text{ tbsp}$ ($16\text{ g}$) natural peanut butter ($190\text{ kcal}$) |
-| **Wednesday** | **Dinner** | Stir-Fried Tofu/Paneer & Broccoli with Garlic Soya Sauce | $100\text{ g}$ paneer/tofu + $1.5\text{ cups}$ ($150\text{ g}$) broccoli, carrots & baby corn stir-fry ($410\text{ kcal}$) |
-| **Thursday** | **Breakfast** | Vegetable Poha with Peas, Peanuts & Curd | $1.5\text{ cups}$ ($180\text{ g}$) flattened rice poha with $15\text{ g}$ peanuts + $1/2\text{ cup}$ ($100\text{ g}$) curd ($420\text{ kcal}$) |
-| **Thursday** | **Lunch** | Whole Wheat Roti, Chana Masala & Beetroot Raita | 2 medium rotis ($70\text{ g}$ flour) + $1\text{ cup}$ ($180\text{ g}$) chickpea curry + $1/2\text{ cup}$ ($100\text{ g}$) beetroot raita ($570\text{ kcal}$) |
-| **Thursday** | **Light Snack** | Handful of Mixed Nuts & Seeds | 6 almonds, 3 walnut halves & $1\text{ tbsp}$ pumpkin seeds ($25\text{ g}$ total) ($160\text{ kcal}$) |
-| **Thursday** | **Dinner** | Lauki (Bottle Gourd) Chana Dal & 1 Multigrain Roti | $1.5\text{ cups}$ ($220\text{ g}$) lauki-chana dal curry + 1 medium multigrain roti ($35\text{ g}$) ($400\text{ kcal}$) |
-| **Friday** | **Breakfast** | Paneer Bhurji with Whole Wheat Toast | $100\text{ g}$ scrambled spiced paneer with onions/tomatoes + 2 slices whole wheat toast ($70\text{ g}$) ($440\text{ kcal}$) |
-| **Friday** | **Lunch** | Vegetable Pulao, Kadhi Pakora (Baked) & Green Salad | $1.5\text{ cups}$ ($200\text{ g}$) veg pulao + $1\text{ cup}$ ($180\text{ g}$) yogurt-based kadhi + $1\text{ cup}$ ($100\text{ g}$) salad ($550\text{ kcal}$) |
-| **Friday** | **Light Snack** | Roasted Chana (Chickpeas) & Masala Chaas | $1/2\text{ cup}$ ($40\text{ g}$) roasted chana + 1 glass ($250\text{ ml}$) spiced buttermilk ($180\text{ kcal}$) |
-| **Friday** | **Dinner** | Lentil (Masoor Dal) Soup & Sautéed Garlic Spinach | $1.5\text{ bowls}$ ($300\text{ ml}$) thick red lentil soup + $1\text{ cup}$ ($120\text{ g}$) sautéed spinach & mushrooms ($390\text{ kcal}$) |
-| **Saturday** | **Breakfast** | Ragi (Finger Millet) Dosa with Sambar & Coconut Chutney | 2 medium ragi dosas ($120\text{ g}$) + $1\text{ cup}$ ($150\text{ ml}$) sambar + $1\text{ tbsp}$ ($20\text{ g}$) chutney ($410\text{ kcal}$) |
-| **Saturday** | **Lunch** | Jeera Rice, Matar Paneer & Boondi Raita | $1\text{ cup}$ ($150\text{ g}$) jeera rice + $1\text{ cup}$ ($160\text{ g}$) matar paneer ($75\text{ g}$ paneer) + $1/2\text{ cup}$ ($100\text{ g}$) raita ($580\text{ kcal}$) |
-| **Saturday** | **Light Snack** | Papaya Bowl with Chia Seeds & Lime | $1.5\text{ cups}$ ($200\text{ g}$) diced ripe papaya + $1\text{ tsp}$ ($5\text{ g}$) soaked chia seeds ($120\text{ kcal}$) |
-| **Saturday** | **Dinner** | Whole Wheat Vegetable Wrap with Hung Curd Spread | 1 large whole wheat roti ($50\text{ g}$) stuffed with $80\text{ g}$ grilled paneer, bell peppers & $2\text{ tbsp}$ hung curd ($430\text{ kcal}$) |
-| **Sunday** | **Breakfast** | Stuffed Aloo-Methi Paratha with Curd | 1 medium stuffed paratha ($110\text{ g}$, light ghee) + $3/4\text{ cup}$ ($150\text{ g}$) plain curd ($430\text{ kcal}$) |
-| **Sunday** | **Lunch** | Lemon Rice, Mixed Veg Sambar & Curd Rice (Small Portion) | $1\text{ cup}$ ($150\text{ g}$) lemon rice + $1\text{ cup}$ ($180\text{ ml}$) sambar + $1/2\text{ cup}$ ($100\text{ g}$) curd rice ($560\text{ kcal}$) |
-| **Sunday** | **Light Snack** | Baked Sweet Potato Chaat | 1 medium baked sweet potato ($130\text{ g}$) tossed with chaat masala & lemon ($140\text{ kcal}$) |
-| **Sunday** | **Dinner** | Tomato Basil Soup & Grilled Cheese-Paneer Open Toast | $1\text{ bowl}$ ($250\text{ ml}$) tomato soup + 1 slice multigrain bread ($35\text{ g}$) with $40\text{ g}$ grated paneer/cheese ($410\text{ kcal}$) |
+| **Monday** | **Breakfast** | Vegetable Besan (Chickpea) Chilla with Mint Curd Dip | 2 medium chillas (120 g batter) + 1/2 cup (100 g) low-fat curd (380 kcal) |
+| **Monday** | **Lunch** | Brown Rice, Palak Paneer & Cucumber Raita | 1 cup (150 g) cooked brown rice + 1 cup (150 g) palak paneer (80 g paneer) + 1/2 cup (100 g) raita (560 kcal) |
+| **Monday** | **Light Snack** | Roasted Makhana (Fox Nuts) & Green Tea | 1 cup (30 g) ghee-roasted makhana + 1 cup (200 ml) unsweetened green tea (130 kcal) |
+| **Monday** | **Dinner** | Quinoa & Mixed Vegetable Khichdi with Roasted Papad | 1.5 cups (250 g) cooked quinoa-moong dal khichdi + 1 roasted urad papad (430 kcal) |
+| **Tuesday** | **Breakfast** | Savory Oats Upma with Peanuts & Greek Yogurt | 1 bowl (60 g dry oats cooked with veggies & 10 g peanuts) + 1/2 cup (100 g) plain Greek yogurt (410 kcal) |
+| **Tuesday** | **Lunch** | Multigrain Roti, Rajma (Kidney Beans) Masala & Salad | 2 medium rotis (70 g flour) + 1 cup (180 g) rajma curry + 1 cup (100 g) kachumber salad (550 kcal) |
+| **Tuesday** | **Light Snack** | Sprouted Moong Chaat with Lemon | 1 cup (120 g) steamed moong sprouts with chopped onion, tomato & lemon (150 kcal) |
+| **Tuesday** | **Dinner** | Grilled Paneer & Bell Pepper Skewers with Vegetable Clear Soup | 120 g marinated grilled paneer & veggies + 1 bowl (250 ml) clear vegetable soup (420 kcal) |
+| **Wednesday** | **Breakfast** | Moong Dal Toast (Open-Faced) & Spiced Buttermilk (Chaas) | 2 slices whole-wheat bread (70 g) topped with 60 g spiced moong paste + 1 glass (250 ml) chaas (390 kcal) |
+| **Wednesday** | **Lunch** | Millet (Jowar/Bajra) Bhakri, Baingan Bharta & Dal Tadka | 2 medium bhakris (80 g flour) + 1 cup (150 g) baingan bharta + 1/2 cup (100 g) yellow dal (540 kcal) |
+| **Wednesday** | **Light Snack** | Apple Slices with Unsweetened Peanut Butter | 1 medium apple (150 g) + 1 tbsp (16 g) natural peanut butter (190 kcal) |
+| **Wednesday** | **Dinner** | Stir-Fried Tofu/Paneer & Broccoli with Garlic Soya Sauce | 100 g paneer/tofu + 1.5 cups (150 g) broccoli, carrots & baby corn stir-fry (410 kcal) |
+| **Thursday** | **Breakfast** | Vegetable Poha with Peas, Peanuts & Curd | 1.5 cups (180 g) flattened rice poha with 15 g peanuts + 1/2 cup (100 g) curd (420 kcal) |
+| **Thursday** | **Lunch** | Whole Wheat Roti, Chana Masala & Beetroot Raita | 2 medium rotis (70 g flour) + 1 cup (180 g) chickpea curry + 1/2 cup (100 g) beetroot raita (570 kcal) |
+| **Thursday** | **Light Snack** | Handful of Mixed Nuts & Seeds | 6 almonds, 3 walnut halves & 1 tbsp pumpkin seeds (25 g total) (160 kcal) |
+| **Thursday** | **Dinner** | Lauki (Bottle Gourd) Chana Dal & 1 Multigrain Roti | 1.5 cups (220 g) lauki-chana dal curry + 1 medium multigrain roti (35 g) (400 kcal) |
+| **Friday** | **Breakfast** | Paneer Bhurji with Whole Wheat Toast | 100 g scrambled spiced paneer with onions/tomatoes + 2 slices whole wheat toast (70 g) (440 kcal) |
+| **Friday** | **Lunch** | Vegetable Pulao, Kadhi Pakora (Baked) & Green Salad | 1.5 cups (200 g) veg pulao + 1 cup (180 g) yogurt-based kadhi + 1 cup (100 g) salad (550 kcal) |
+| **Friday** | **Light Snack** | Roasted Chana (Chickpeas) & Masala Chaas | 1/2 cup (40 g) roasted chana + 1 glass (250 ml) spiced buttermilk (180 kcal) |
+| **Friday** | **Dinner** | Lentil (Masoor Dal) Soup & Sautéed Garlic Spinach | 1.5 bowls (300 ml) thick red lentil soup + 1 cup (120 g) sautéed spinach & mushrooms (390 kcal) |
+| **Saturday** | **Breakfast** | Ragi (Finger Millet) Dosa with Sambar & Coconut Chutney | 2 medium ragi dosas (120 g) + 1 cup (150 ml) sambar + 1 tbsp (20 g) chutney (410 kcal) |
+| **Saturday** | **Lunch** | Jeera Rice, Matar Paneer & Boondi Raita | 1 cup (150 g) jeera rice + 1 cup (160 g) matar paneer (75 g paneer) + 1/2 cup (100 g) raita (580 kcal) |
+| **Saturday** | **Light Snack** | Papaya Bowl with Chia Seeds & Lime | 1.5 cups (200 g) diced ripe papaya + 1 tsp (5 g) soaked chia seeds (120 kcal) |
+| **Saturday** | **Dinner** | Whole Wheat Vegetable Wrap with Hung Curd Spread | 1 large whole wheat roti (50 g) stuffed with 80 g grilled paneer, bell peppers & 2 tbsp hung curd (430 kcal) |
+| **Sunday** | **Breakfast** | Stuffed Aloo-Methi Paratha with Curd | 1 medium stuffed paratha (110 g, light ghee) + 3/4 cup (150 g) plain curd (430 kcal) |
+| **Sunday** | **Lunch** | Lemon Rice, Mixed Veg Sambar & Curd Rice (Small Portion) | 1 cup (150 g) lemon rice + 1 cup (180 ml) sambar + 1/2 cup (100 g) curd rice (560 kcal) |
+| **Sunday** | **Light Snack** | Baked Sweet Potato Chaat | 1 medium baked sweet potato (130 g) tossed with chaat masala & lemon (140 kcal) |
+| **Sunday** | **Dinner** | Tomato Basil Soup & Grilled Cheese-Paneer Open Toast | 1 bowl (250 ml) tomato soup + 1 slice multigrain bread (35 g) with 40 g grated paneer/cheese (410 kcal) |
 
-*(Daily Average Intake: $\approx 1,520 - 1,590\text{ kcal}$ base; add $1-2\text{ tsp}$ healthy cooking fats/ghee per day as needed to reach $1,750 - 1,850\text{ kcal}$.)*
+*(Daily Average Intake: ~1,520 - 1,590 kcal base; add 1-2 tsp healthy cooking fats/ghee per day as needed to reach 1,750 - 1,850 kcal.)*
 
 ---
 
 ### **Complementary Home Exercise Pattern (35–40 Mins/Day)**
 
-To effectively utilize the energy from 4 daily meals, maintain muscle mass (which naturally declines after age 40), and burn an extra **$250 - 350\text{ kcal}$ per session**, follow this weekly home pattern (no gym equipment required):
+To effectively utilize the energy from 4 daily meals, maintain muscle mass (which naturally declines after age 40), and burn an extra **250 - 350 kcal per session**, follow this weekly home pattern (no gym equipment required):
 
 #### **1. Warm-Up (5 Minutes – Daily)**
 * **Marching in place / High knees (light):** 1 minute
@@ -93,6 +93,6 @@ To effectively utilize the energy from 4 daily meals, maintain muscle mass (whic
 ---
 
 ### **Key Dietitian Tips for Success**
-1. **Hydration:** Drink $2.5 - 3\text{ liters}$ of water daily. Have a glass of water 20 minutes before Lunch and Dinner to prevent overeating.
-2. **Meal Timing:** Keep a $3.5 - 4\text{ hour}$ gap between meals, and finish Dinner at least $2.5 - 3\text{ hours}$ before bedtime to optimize overnight fat metabolism and digestion.
+1. **Hydration:** Drink 2.5 - 3 liters of water daily. Have a glass of water 20 minutes before Lunch and Dinner to prevent overeating.
+2. **Meal Timing:** Keep a 3.5 - 4 hour gap between meals, and finish Dinner at least 2.5 - 3 hours before bedtime to optimize overnight fat metabolism and digestion.
 3. **Dairy Substitution:** Greek yogurt, hung curd, and paneer provide slow-digesting casein protein—ideal for muscle repair at age 41 without causing the bloating sometimes associated with plain liquid milk.
