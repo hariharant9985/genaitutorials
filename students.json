@@ -42,5 +42,16 @@
         "total": 179.0,
         "average": 59.666666666666664,
         "grade": "D"
+    },
+    "105": {
+        "name": "Student5",
+        "subjects": {
+            "Subject1": 78.0,
+            "Subject2": 98.0,
+            "Subject3": 78.0
+        },
+        "total": 254.0,
+        "average": 84.66666666666667,
+        "grade": "A"
     }
 }
